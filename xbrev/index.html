@@ -1,0 +1,61 @@
+<!-- Version 2.5-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xbox Board Revision Identifier | Original Xbox Console Identification</title>
+    <link rel="icon" href="images/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="images/favicon-96x96.png" sizes="96x96" type="image/png">
+    <link rel="icon" href="images/favicon-100x100.png" sizes="100x100" type="image/png">
+    <meta name="description" content="Identify the revision of your Original Xbox console. Use this tool to determine your Original Xbox board revision by entering the serial number.">
+    <meta name="keywords" content="Original Xbox, Original Xbox revision identification, Original Xbox board revision, Original Xbox model identification, Original Xbox console version, Original Xbox serial identifier">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="display-4 text-center mb-4">Xbox Board Revision Identifier</h1>
+        <p class="text-center">Enter your Xbox serial number below to identify the board revision:</p>
+        <div class="form-group">
+            <input type="text" id="serialNumber" class="form-control mb-2" placeholder="Enter Serial Number (e.g., 2130963 15003)" aria-label="Xbox Serial Number">
+        </div>
+        <button id="identifyBtn" class="btn btn-primary btn-block">Identify Revision</button>
+        <button id="identifyBarcodeBtn" class="btn btn-secondary btn-block mt-2">Identify Barcode</button>
+        <div class="text-center mt-2">
+            <a href="https://discord.com/oauth2/authorize?client_id=1301631441007808543" target="_blank">Try our new Discord bot!</a>
+        </div>
+        <div id="videoContainer" class="overlay" style="display: none;">
+            <video id="video" width="80%" height="auto"></video>
+            <button id="closeVideoBtn" class="btn btn-danger mt-2">Close</button>
+        </div>
+        <div id="result" class="mt-4"></div>
+    </div>
+
+    <footer class="footer-bar">
+        <p> 
+            <a href="mailto:grapes@xbrev.com"><i class="fas fa-envelope"></i> grapes@xbrev.com</a> | 
+            <a href="https://discord.com/users/byte.dev" target="_blank"><i class="fab fa-discord"></i> byte.dev</a> | <a href="/privacy" title="Privacy Policy"><i class="fas fa-user-shield"></i> Privacy Policy</a> | <a href="/changelog" title="Changelog"><i class="fas fa-file-alt"></i> Changelog</a>
+        </p>
+        <p>Made with <span style="color: #e25555;">❤️</span> for Xbox enthusiasts</p>
+        <p class="footer-links">
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/2.3.3/purify.min.js"></script>
+    <script src="https://unpkg.com/@zxing/library@latest"></script>
+    <script src="/assets/js/barcode.js"></script>
+    <script src="/assets/js/script.js"></script>
+
+    <div id="barcodeModal" class="modal fade" tabindex="-1" aria-labelledby="barcodeModalLabel" aria-hidden="true">
+        <!-- Modal content will be dynamically populated by JavaScript -->
+    </div>
+</body>
+
+</html>

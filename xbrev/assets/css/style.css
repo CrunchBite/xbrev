@@ -1,0 +1,201 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    flex-grow: 1;
+}
+
+#result {
+    display: none;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #333;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.result-card {
+    border: 1px solid #e3e6ea;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #f8f9fa;
+}
+
+.result-card h5 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #6a11cb;
+}
+
+.result-card p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.btn-primary {
+    background-color: #6a11cb;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2575fc;
+}
+
+.footer-bar {
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    padding: 5px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    position: relative;
+    bottom: 0;
+    left: 0;
+    margin-top: auto;
+    line-height: 1.4; /* Compact line spacing */
+}
+
+.footer-bar a {
+    color: #bbb;
+    text-decoration: none;
+    padding: 0 5px;
+}
+
+.footer-bar a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bar i {
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+.footer-links {
+    margin-top: 3px;
+    font-size: 0.8rem;
+}
+
+.footer-links a {
+    padding: 0 8px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.copy-alert {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    z-index: 9999;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    background-color: #6a11cb; /* Color for success alert */
+    color: #ffffff;
+    transform: translateY(0);
+}
+
+.copy-alert.fade-out {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.copy-alert.alert-danger {
+    background-color: #dc3545; /* Red color for error alert */
+    color: white;
+}
+
+/* Styling for the barcode scanning overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Style for the video element within the overlay */
+.overlay video {
+    border: 3px solid #6a11cb;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Style for the close button */
+#closeVideoBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #dc3545;
+    border: none;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover and active states for close button */
+#closeVideoBtn:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+#closeVideoBtn:active {
+    transform: scale(0.95);
+}
+
+/* Fade-in animation for overlay */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.back-button {
+    position: fixed;
+    top: 50px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+.back-button:hover {
+    background-color: #0056b3;
+}

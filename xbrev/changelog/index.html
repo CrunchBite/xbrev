@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Log | Xbox Board Revision Identifier</title>
+    <link rel="icon" href="images/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="images/favicon-96x96.png" sizes="96x96" type="image/png">
+    <link rel="icon" href="images/favicon-100x100.png" sizes="100x100" type="image/png">
+    <meta name="description" content="Explore the complete version history and updates for Xbox Board Revision Identifier.">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <!-- Back Button -->
+    <button class="back-button" onclick="window.location.href='/'">⬅ Back</button>
+
+    <div class="container my-5">
+        <h1 class="display-4 text-center">Change Log</h1>
+        <p class="text-center"><strong>Latest Update: Version 2.6 (In Progress)</strong></p>
+        
+        <section>
+            <h2>Base Functionality</h2>
+            <p>The base functionality for the Xbox Board Revision Identifier tool was implemented, laying the groundwork for core features such as serial number validation, board revision identification, and factory location detection.</p>
+        </section>
+        
+        <section>
+            <h2>Version 2.0 - Official Release</h2>
+            <ul>
+                <li><strong>Initial Version:</strong> Created the foundational HTML structure for Xbox Board Revision Identifier tool.</li>
+                <li><strong>Serial Number Validation:</strong> Enabled format validation for accurate Xbox serial number input.</li>
+                <li><strong>Board Revision Identification (Serial):</strong> Implemented board revision detection based on week code in the serial number.</li>
+                <li><strong>Factory Location Identification:</strong> Added factory location identification based on factory code within the serial number.</li>
+                <li><strong>Bootstrap Styling:</strong> Enhanced UI with Bootstrap for a more user-friendly experience.</li>
+                <li><strong>Video Encoder Identification:</strong> Developed logic to detect video encoder type by board revision.</li>
+                <li><strong>Kernel Version Identification:</strong> Included kernel version details for each identified board revision.</li>
+                <li><strong>Manufacture Date Identification (Input Date):</strong> Enabled board revision identification based on user-entered manufacture date.</li>
+                <li><strong>Combined Inputs for Greater Accuracy:</strong> Improved accuracy by cross-referencing serial number and manufacture date.</li>
+                <li><strong>Prioritize Serial Number Data:</strong> Prioritized board revision data derived from the serial number in cases of data conflicts.</li>
+                <li><strong>Removed Scene-Based Revisions:</strong> Focused on official Microsoft board revisions, removing unofficial scene-based references like 1.5.</li>
+                <li><strong>Manufacture Date Calculation (From Serial):</strong> Enabled manufacture date display based on the serial number alone.</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>Additional Updates</h2>
+            <h3>Version 2.1</h3>
+            <ul>
+                <li>Removed bold brackets in encoder information (<code>determineVideoEncoder</code>).</li>
+            </ul>
+            
+            <h3>Version 2.2</h3>
+            <ul>
+                <li>Removed support for lookup by date.</li>
+                <li>Added RAM identification based on PCB version.</li>
+                <li>Included favicons and 404 & 403 error pages.</li>
+            </ul>
+            
+            <h3>Version 2.3</h3>
+            <ul>
+                <li>Corrected identification logic and added support for edge cases.</li>
+                <li>Added barcode scanning for input.</li>
+                <li>Modularized the barcode function.</li>
+                <li>Disabled barcode scanning for desktop devices due to performance considerations.</li>
+            </ul>
+            
+            <h3>Version 2.4</h3>
+            <ul>
+                <li>Refined identification logic to further support edge cases.</li>
+                <li>Added TSOP information.</li>
+                <li>Added LPC status.</li>
+                <li>Added MCPX version.</li>
+                <li>Enabled barcode scanning for input (desktop-disabled).</li>
+            </ul>
+            
+            <h3>Version 2.5 (Current)</h3>
+            <ul>
+                <li>Corrected logic, removed rounding, and improved support for edge cases.</li>
+                <li>Redesigned barcode option to a prompt window (upload or scan).</li>
+                <li>Allowed barcode scanner to accept uploaded images.</li>
+                <li>Barcode Image Upload: Users can now upload an image file of a barcode directly from their device. The system will automatically decode the barcode and populate the serial number field.</li>
+                <li>All barcode image files are processed locally within the user's browser. No files are uploaded or transferred to the server, ensuring data privacy and preventing potential security risks.</li>
+                <li>Improved UX for barcode functionality.</li>
+                <li>Reorganized displayed output for clarity.</li>
+                <li>Added schematics for the RAM modules and video encoders.</li>
+                <li>Fixed copy function to remove extra space added after the GPU line.</li>
+                <li>Removed encoder warning due to rarity and general inapplicability for most users.</li>
+                <li>Added privacy policy and change log pages.</li>
+                <li>Updated footer to include the new pages.</li>
+                <li>Reorganized the file structure, including assets, images, and pages.</li>
+                <li>Added warning for early 1.1 (1.0) consoles manufactured in Mexico.</li>
+
+            </ul>
+        </section>
+        
+        <section>
+            <h2>In Progress</h2>
+            <h3>Version 2.6 (Closed Alpha)</h3>
+
+            <section>
+            <h4>Active Development</h4>
+            <ul>
+                <li>Public API.</li>
+
+            </ul>
+        </section>
+        <section>
+            <h4>Future Development</h4>
+            <ul>
+                <li>Replace the information and warning icons with a "More Info" button that displays pictures and notes for each component. (Gathering Data)</li>
+
+            </ul>
+        </section>
+        </section>
+    </div>
+
+    <footer class="footer-bar">
+        <p> 
+            <a href="mailto:grapes@xbrev.com"><i class="fas fa-envelope"></i> grapes@xbrev.com</a> | 
+            <a href="https://discord.com/users/byte.dev" target="_blank"><i class="fab fa-discord"></i> byte.dev</a> | <a href="/privacy" title="Privacy Policy"><i class="fas fa-user-shield"></i> Privacy Policy</a> | <a href="/changelog" title="Changelog"><i class="fas fa-file-alt"></i> Changelog</a>
+        </p>
+        <p>Made with <span style="color: #e25555;">❤️</span> for Xbox enthusiasts</p>
+        <p class="footer-links">
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
